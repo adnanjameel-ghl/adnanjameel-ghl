@@ -1,25 +1,27 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090909,50:450A0A,100:991B1B&height=220&section=header&text=ADNAN%20JAMEEL&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=GOHIGHLEVEL%20%7C%20AI%20AUTOMATION%20SPECIALIST&descSize=15&descAlignY=58&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090909,50:450A0A,100:991B1B&height=220&section=header&text=ADNAN%20JAMEEL&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=GOHIGHLEVEL%20EXPERT%20%7C%20CRM%20AUTOMATION&descSize=15&descAlignY=58&animation=fadeIn" width="100%" />
 
 <br>
 
 # BUILDING INTELLIGENT SYSTEMS.
 ### AUTOMATING BUSINESS GROWTH.
 
-I design, build, and optimize powerful GoHighLevel and AI automation systems that help businesses streamline operations, capture more leads, and scale with confidence.
+I design, build, and optimise powerful GoHighLevel and AI automation systems that help businesses streamline operations, capture more leads, and scale with confidence.
 
 <br>
 
 <a href="https://adnanjameelautomation.netlify.app/">
-<img src="https://img.shields.io/badge/EXPLORE_PORTFOLIO-DC2626?style=for-the-badge&logo=netlify&logoColor=white" />
+<img src="https://img.shields.io/badge/EXPLORE_PORTFOLIO-DC2626?style=for-the-badge&logo=netlify&logoColor=white" alt="Explore Portfolio" />
 </a>
-<a href="https://www.linkedin.com/in/adnanjameel091">
-<img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-171717?style=for-the-badge&logo=linkedin&logoColor=white" />
+<a href="https://www.fiverr.com/s/Bb8e9r5">
+<img src="https://img.shields.io/badge/HIRE_ON_FIVERR-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Hire on Fiverr" />
 </a>
 <a href="https://www.upwork.com/freelancers/~01b36b5436c42666b9">
-<img src="https://img.shields.io/badge/HIRE_ON_UPWORK-14A800?style=for-the-badge&logo=upwork&logoColor=white" />
+<img src="https://img.shields.io/badge/HIRE_ON_UPWORK-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Hire on Upwork" />
+</a>
+<a href="https://www.linkedin.com/in/adnanjameel091">
+<img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
 </a>
 
 </div>
@@ -28,15 +30,24 @@ I design, build, and optimize powerful GoHighLevel and AI automation systems tha
 
 ## ◈ ABOUT ME
 
-I'm **Adnan Jameel**, a GoHighLevel Expert and AI Automation Specialist with **2+ years of hands-on experience** building, integrating, and optimizing business automation systems.
+I'm **Adnan Jameel**, a **GoHighLevel Expert** based in **Pakistan**, specialising in **CRM automation, funnels, and workflows**.
 
-My work focuses on transforming manual processes into intelligent, connected, and scalable systems.
+I help businesses replace manual, disconnected processes with intelligent, connected systems — from first lead capture through follow-up, booking, and client onboarding.
 
 I don't just build workflows. I engineer complete automation ecosystems designed around real business needs.
 
 ---
 
-## ◈ CORE EXPERTISE
+## ◈ CORE SKILLS
+
+<p align="center">
+<img src="https://img.shields.io/badge/GoHighLevel-DC2626?style=for-the-badge&logoColor=white" alt="GoHighLevel" />
+<img src="https://img.shields.io/badge/CRM_Automation-171717?style=for-the-badge&logoColor=white" alt="CRM Automation" />
+<img src="https://img.shields.io/badge/Funnels-991B1B?style=for-the-badge&logoColor=white" alt="Funnels" />
+<img src="https://img.shields.io/badge/Workflows-450A0A?style=for-the-badge&logoColor=white" alt="Workflows" />
+<img src="https://img.shields.io/badge/AI_Automation-111827?style=for-the-badge&logoColor=white" alt="AI Automation" />
+<img src="https://img.shields.io/badge/Lead_Generation-DC2626?style=for-the-badge&logoColor=white" alt="Lead Generation" />
+</p>
 
 <table>
 <tr>
@@ -44,50 +55,24 @@ I don't just build workflows. I engineer complete automation ecosystems designed
 
 ### 01 / GOHIGHLEVEL
 
-- Complete CRM Architecture
-- Funnels & Website Development
-- SaaS Mode & Snapshots
-- Pipelines & Opportunity Management
-- Calendars & Appointment Systems
-- Sub-account Setup & Configuration
+- Complete CRM architecture
+- Funnels & website development
+- Pipelines & opportunity management
+- Calendars & appointment systems
+- SaaS mode & snapshots
+- Forms, surveys & lead capture
 
 </td>
 <td width="50%" valign="top">
 
-### 02 / AI AUTOMATION
+### 02 / AUTOMATION
 
-- AI Voice Agents
-- AI Chat Agents
-- Intelligent Lead Qualification
-- Automated Appointment Booking
-- Conversational AI Systems
-- AI-powered Customer Support
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 03 / WORKFLOW ENGINEERING
-
-- Advanced GHL Workflows
-- Lead Nurturing Systems
-- Appointment Reminders
-- No-show Recovery
-- Review Automation
-- Custom Automation Logic
-
-</td>
-<td width="50%" valign="top">
-
-### 04 / API & INTEGRATIONS
-
-- REST API v2
-- Custom API Integrations
-- Webhooks & Event Automation
-- n8n & Zapier
-- Make Automation
-- Google Sheets Integrations
+- Workflow design & optimisation
+- Lead follow-up automation
+- Appointment reminders & no-show recovery
+- Pipeline & task automation
+- AI-powered automation systems
+- Audits, fixes & system clean-up
 
 </td>
 </tr>
@@ -95,96 +80,38 @@ I don't just build workflows. I engineer complete automation ecosystems designed
 
 ---
 
-## ◈ TECHNOLOGY STACK
+## ◈ SERVICES
+
+- **GoHighLevel setup & configuration** — accounts, sub-accounts, and CRM structure built properly from day one
+- **Funnels & landing pages** — high-converting pages connected directly to your pipeline
+- **Workflow automation** — follow-up, reminders, onboarding, and internal notifications
+- **Pipeline & calendar systems** — clear stages, smart booking, and fewer missed appointments
+- **Audits & troubleshooting** — finding broken workflows, leaks, and missed opportunities
+- **AI automation** — intelligent systems that save time and respond faster
+
+---
+
+## ◈ FEATURED WORK
+
+- **[GHL Audit Checklist](https://github.com/adnanjameel-ghl/ghl-audit-checklist)** — a practical checklist for auditing GoHighLevel accounts, funnels, and workflows
+- **[GHL Automation Examples](https://github.com/adnanjameel-ghl/ghl-automation-examples)** — real-world GoHighLevel automation examples and workflow ideas
+- **[Portfolio](https://adnanjameelautomation.netlify.app/)** — selected work, services, and results
+
+---
+
+## ◈ LET'S CONNECT
+
+<p align="center">
+<a href="https://adnanjameelautomation.netlify.app/">Portfolio</a> •
+<a href="https://www.fiverr.com/s/Bb8e9r5">Fiverr</a> •
+<a href="https://www.upwork.com/freelancers/~01b36b5436c42666b9">Upwork</a> •
+<a href="https://www.linkedin.com/in/adnanjameel091">LinkedIn</a>
+</p>
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/GoHighLevel-CRM-DC2626?style=for-the-badge" />
-<img src="https://img.shields.io/badge/AI-Voice%20%26%20Chat-171717?style=for-the-badge" />
-<img src="https://img.shields.io/badge/n8n-Automation-EA4B71?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Zapier-Integration-FF4A00?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Make-Workflows-6D00CC?style=for-the-badge" />
-<img src="https://img.shields.io/badge/REST_API-v2-2563EB?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Webhooks-Integration-52525B?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Google_Sheets-Automation-0F9D58?style=for-the-badge" />
+**GoHighLevel Expert | CRM Automation | Funnels & Workflows**
 
-</div>
-
----
-
-## ◈ HOW I WORK
-
-```mermaid
-flowchart LR
-    A["DISCOVER"] --> B["ARCHITECT"]
-    B --> C["BUILD"]
-    C --> D["INTEGRATE"]
-    D --> E["OPTIMIZE"]
-
-    style A fill:#18181B,color:#fff,stroke:#52525B
-    style B fill:#18181B,color:#fff,stroke:#52525B
-    style C fill:#991B1B,color:#fff,stroke:#DC2626
-    style D fill:#18181B,color:#fff,stroke:#52525B
-    style E fill:#14532D,color:#fff,stroke:#22C55E
-```
-
-Every project follows a structured approach:
-
-- Understand business goals and requirements.
-- Design a scalable automation architecture.
-- Build and configure the required systems.
-- Connect APIs and external platforms.
-- Test, troubleshoot, and optimize performance.
-
----
-
-## ◈ WHAT I BRING TO YOUR BUSINESS
-
-| BUSINESS CHALLENGE | MY SOLUTION |
-|---|---|
-| Leads going cold | Automated lead nurturing |
-| Manual follow-ups | Intelligent AI workflows |
-| Missed appointments | Booking & reminder automation |
-| Disconnected systems | API & webhook integrations |
-| CRM inefficiencies | Optimized GoHighLevel architecture |
-| Repetitive operations | End-to-end business automation |
-
----
-
-## ◈ LET'S BUILD SOMETHING POWERFUL
-
-<div align="center">
-
-### YOUR NEXT AUTOMATION PROJECT STARTS HERE.
-
-Whether you need a complete GoHighLevel setup, AI Voice Agent, intelligent chatbot, custom integration, or workflow optimization — let's make it happen.
-
-<br>
-
-<a href="https://www.upwork.com/freelancers/~01b36b5436c42666b9">
-<img src="https://img.shields.io/badge/WORK_WITH_ME_ON_UPWORK-14A800?style=for-the-badge&logo=upwork&logoColor=white" />
-</a>
-
-<a href="https://www.linkedin.com/in/adnanjameel091">
-<img src="https://img.shields.io/badge/LET'S_CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<a href="https://adnanjameelautomation.netlify.app/">
-<img src="https://img.shields.io/badge/VIEW_MY_PORTFOLIO-DC2626?style=for-the-badge&logo=netlify&logoColor=white" />
-</a>
-
-<br><br>
-
-**2+ YEARS EXPERIENCE**
-
-*Available for freelance projects and professional opportunities.*
-
-*Flexible working hours with full overlap for US and UK time zones.*
-
-<br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:991B1B,50:450A0A,100:090909&height=120&section=footer" width="100%" />
-
-<sub>ADNAN JAMEEL · GOHIGHLEVEL EXPERT · AI AUTOMATION SPECIALIST</sub>
+<sub>Pakistan • Available for freelance projects and long-term automation partnerships</sub>
 
 </div>
